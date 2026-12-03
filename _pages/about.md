@@ -11,3 +11,5 @@ redirect_from:
 I do research in quantum error correction and control. 
 
 Beyond research, I love to read, hike, and bike.
+
+Sapere Aude!
